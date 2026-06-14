@@ -1,0 +1,10 @@
+Best Model: Logistic Regression
+
+              precision    recall  f1-score   support
+
+    No Churn       0.96      0.98      0.97       415
+       Churn       0.96      0.91      0.94       185
+
+    accuracy                           0.96       600
+   macro avg       0.96      0.95      0.95       600
+weighted avg       0.96      0.96      0.96       600
